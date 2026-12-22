@@ -1,5 +1,5 @@
 export default function PortraitFrame({
-  imageSrc = "/profile.jpg",
+  imageSrc = `${import.meta.env.BASE_URL}profile.jpg`,
   imageAlt = "Portrait of K. Nithin",
 }) {
   return (

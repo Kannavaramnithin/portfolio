@@ -139,7 +139,7 @@ export default function App() {
             <p className="hero-intro">I am an aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, Deep Learning, and Full-Stack Development. I enjoy transforming innovative ideas into practical technology solutions.</p>
             <div className="hero-actions">
               <a className="button primary" href="#projects">Explore Projects <ArrowDown size={17} /></a>
-              <a className="button secondary" href="/K-Nithin-Resume.txt" download><Download size={17} /> Download Resume</a>
+              <a className="button secondary" href={`${import.meta.env.BASE_URL}K-Nithin-Resume.txt`} download><Download size={17} /> Download Resume</a>
             </div>
             <div className="socials">
               <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={20} /></a>
